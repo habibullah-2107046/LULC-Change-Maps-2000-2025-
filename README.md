@@ -84,7 +84,7 @@ The project is financed by:
 
 Project details:
 
-- **Project Director:** Md. Naimur Rahman  
+- **Project Director:** Md. Naimur Rahman, Lecturer, Department of Urban & Regional Planning, REUT  
 - **Department:** Urban & Regional Planning (URP), RUET  
 - **Income Year:** 2025–2026  
 - **Project Duration:** 1 Year  
@@ -109,7 +109,8 @@ LULC Change Maps (2000-2025)
 ## Author
 
 **Md. Habibullah Masbah**  
-Undergraduate Student  
+Undergraduate Student 
+ID: 2107046  
 Department of Urban & Regional Planning  
 Rajshahi University of Engineering & Technology (RUET), Bangladesh
 
