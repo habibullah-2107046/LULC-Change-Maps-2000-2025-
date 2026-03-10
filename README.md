@@ -121,4 +121,4 @@ Rajshahi University of Engineering & Technology (RUET), Bangladesh
 This project is licensed under the **MIT License**.
 
 You are free to use, modify, and distribute this work with proper attribution.  
-See the **LICENSE** file for details.
+See the [LICENSE](LICENSE) file for more details.
